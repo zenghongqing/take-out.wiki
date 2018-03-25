@@ -1,2 +1,0 @@
-本项目的后台由nodejs+mongoose+koa2+jwt实现注册登录功能，其余通过读取mock静态数据数传到前端。前端则由vue框架主导，css样式则用sass，部分图片则用ali-fonts以及icomoon字体实现，后续在加PWA，webpack4.0等新功能，后台nodejs部分也可以继续深化。接下来具体总结下：
-
